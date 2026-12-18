@@ -2,9 +2,9 @@
 cask "nautili-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.13"
-  sha256 arm:   "0b2c19c9ddfba0d12dc07c735c4d7e20eb879f674803f3998af19280b1be54d4",
-         intel: "3d0744c4a537e7b7e37d4c22131e2087b336254a1b5e17163495b5dda5c46585"
+  version "0.0.14"
+  sha256 arm:   "41cc83eb025ef479441c826068764cd0e65eb1d451bf73ab837b18f14a358a29",
+         intel: "cd1968a2b9dc79bc8c42ef0618b96fd3b1e67469e0378c099350572b068c1649"
 
   url "https://releases.nautili.ai/stable/desktop/#{version}/nautili-desktop-mac-#{arch}.dmg"
   name "Nautili"

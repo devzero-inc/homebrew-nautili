@@ -5,27 +5,27 @@
 class Nautili < Formula
   desc "Terminal client for Nautili (nt)"
   homepage "https://www.nautili.ai/"
-  version "0.0.13"
+  version "0.0.14"
 
   depends_on "ripgrep"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://releases.nautili.ai/stable/cli/0.0.13/nt-darwin-arm64.zip"
-      sha256 "32fc512d8e09aa49b4137e046bdbd792977c409e76fcbca874e95477fd807736"
+      url "https://releases.nautili.ai/stable/cli/0.0.14/nt-darwin-arm64.zip"
+      sha256 "20403fb9fa78a60cc5caa141a77254996a15d18b1e1cebaddcb4347a920ae5a7"
     else
-      url "https://releases.nautili.ai/stable/cli/0.0.13/nt-darwin-x64-baseline.zip"
-      sha256 "32d0d049acfd5cc4e59a1af1f61ca7e910f37c5827e5533cfcd406684ed85b6d"
+      url "https://releases.nautili.ai/stable/cli/0.0.14/nt-darwin-x64-baseline.zip"
+      sha256 "d93b0820fa6cca9a505efac25fb94ae843cc2ce0df8f16509e9f5361786f4a3a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://releases.nautili.ai/stable/cli/0.0.13/nt-linux-arm64.tar.gz"
-      sha256 "87da35d19ecacab4245d561a7e4304c9f41f9b154b5ce8b9c133320ec5aa6053"
+      url "https://releases.nautili.ai/stable/cli/0.0.14/nt-linux-arm64.tar.gz"
+      sha256 "3f1ca66ba0b235a65a24093091185518ca8a083893850cfdbca482f6accde90e"
     else
-      url "https://releases.nautili.ai/stable/cli/0.0.13/nt-linux-x64-baseline.tar.gz"
-      sha256 "4d2bab7da1989bf3b85f48af88403c3773b982e17f3ddca9f2481a17eef2f015"
+      url "https://releases.nautili.ai/stable/cli/0.0.14/nt-linux-x64-baseline.tar.gz"
+      sha256 "2a3a27908bba061a4215fc58fdaa7e322d0d885fef88592ee880d79a5ce7511d"
     end
   end
 
